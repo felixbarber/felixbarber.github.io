@@ -17,6 +17,7 @@ I'm a physicist turned biologist. I lead the [Barber Lab](https://barbermicro.co
 
 Email, GitHub, X and LinkedIn links are on every page. Find me elsewhere:
 
+- **Ohio State** ![](/assets/img/logos/osu.svg){: .kv-logo} [Microbiology faculty profile](https://microbiology.osu.edu/people/barber.527)
 - **ORCID** ![](/assets/img/logos/orcid.svg){: .kv-logo} [0000-0003-1252-5181](https://orcid.org/0000-0003-1252-5181)
 - **Google Scholar** ![](/assets/img/logos/google-scholar.svg){: .kv-logo} [Profile](https://scholar.google.com/citations?user=wU6Gh3QAAAAJ&hl=en)
 - **ResearchGate** ![](/assets/img/logos/researchgate.svg){: .kv-logo} [Profile](https://www.researchgate.net/profile/Felix-Barber)
