@@ -25,3 +25,4 @@ social-network-links:
   github: felixbarber
   twitter: FelixBarber9
   linkedin: felix-barber
+  lab: https://barbermicro.com     # shown as the lab site's tab icon (assets/img/logos/barbermicro.png)
