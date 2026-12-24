@@ -18,7 +18,7 @@ I'm a physicist turned biologist. I lead the [Barber Lab](https://barbermicro.co
 Email, GitHub and LinkedIn are in the footer below. Find me elsewhere:
 
 - **orcid** [0000-0003-1252-5181](https://orcid.org/0000-0003-1252-5181)
-- **scholar** [Google Scholar](https://scholar.google.com/citations?user=eXbwJsQAAAAJ&hl=en&authuser=2)
+- **scholar** [Google Scholar](https://scholar.google.com/citations?user=wU6Gh3QAAAAJ&hl=en)
 - **researchgate** [ResearchGate](https://www.researchgate.net/profile/Felix-Barber)
 - **cv** [download PDF](/CV_2025.pdf)
 {: .kv}
