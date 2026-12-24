@@ -68,12 +68,11 @@ ul.kv > li > strong:first-child, ol.kv > li > strong:first-child {
 }
 ul.kv img { display: block; width: 100%; max-width: 340px; height: auto; margin: 8px 0 0; border: 1px solid #e5e5e5; border-radius: 4px; }
 
-/* third column of small institution logos (About: employment, education) */
-ul.kv.with-logos > li { min-height: 30px; padding-right: 46px; }
+/* small logos between the label and the text (About: employment, education; Home: links) */
 ul.kv.with-logos > li > img.kv-logo {
   position: absolute;
-  top: 0;
-  right: 0;
+  top: -5px;
+  left: calc(10.5em - 40px);   /* right end of the label column, just before the text */
   width: 30px;
   height: 30px;
   max-width: none;
@@ -82,6 +81,7 @@ ul.kv.with-logos > li > img.kv-logo {
   border-radius: 0;
   object-fit: contain;
 }
+ul.kv.small-logos > li > img.kv-logo { top: 0; left: calc(10.5em - 30px); width: 20px; height: 20px; }
 
 /* ---------- publications ---------- */
 
@@ -138,4 +138,7 @@ ol.pubs a:hover { color: #fff; background: #267CB9; font-weight: normal; }
   .site-nav { flex-direction: row; flex-wrap: wrap; gap: 4px 14px; margin-bottom: 20px; }
   ul.kv > li, ol.kv > li { padding-left: 0; }
   ul.kv > li > strong:first-child, ol.kv > li > strong:first-child { display: block; position: static; width: auto; margin-bottom: 2px; }
+  ul.kv.with-logos > li { padding-left: 42px; }             /* logo to the left of the label and text */
+  ul.kv.small-logos > li { padding-left: 30px; }
+  ul.kv.with-logos > li > img.kv-logo { top: 1px; left: 0; }
 }

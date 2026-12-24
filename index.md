@@ -17,11 +17,11 @@ I'm a physicist turned biologist. I lead the [Barber Lab](https://barbermicro.co
 
 Email, GitHub, X and LinkedIn links are on every page. Find me elsewhere:
 
-- **orcid** [0000-0003-1252-5181](https://orcid.org/0000-0003-1252-5181)
-- **scholar** [Google Scholar](https://scholar.google.com/citations?user=wU6Gh3QAAAAJ&hl=en)
-- **researchgate** [ResearchGate](https://www.researchgate.net/profile/Felix-Barber)
-- **ncbi** [My Bibliography](https://www.ncbi.nlm.nih.gov/myncbi/1jUni0jTubuYpV/bibliography/public/)
-{: .kv}
+- **ORCID** ![](/assets/img/logos/orcid.svg){: .kv-logo} [0000-0003-1252-5181](https://orcid.org/0000-0003-1252-5181)
+- **Google Scholar** ![](/assets/img/logos/google-scholar.svg){: .kv-logo} [Profile](https://scholar.google.com/citations?user=wU6Gh3QAAAAJ&hl=en)
+- **ResearchGate** ![](/assets/img/logos/researchgate.svg){: .kv-logo} [Profile](https://www.researchgate.net/profile/Felix-Barber)
+- **NCBI** ![](/assets/img/logos/ncbi.png){: .kv-logo} [My Bibliography](https://www.ncbi.nlm.nih.gov/myncbi/1jUni0jTubuYpV/bibliography/public/)
+{: .kv .with-logos .small-logos}
 
 <figure>
   <img src="/assets/img/phd_defense_slide.jpg" alt="Budding yeast image processing" width="1600" height="960" loading="lazy">
