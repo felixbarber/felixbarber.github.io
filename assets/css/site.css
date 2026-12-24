@@ -53,7 +53,7 @@ figure.small img { width: 260px; }
 
 p.lede { font-size: 15px; }
 
-/* ---------- key/value lists: updates, contact, education, honors ---------- */
+/* ---------- key/value lists: updates, contact, employment, education, honors ---------- */
 
 ul.kv, ol.kv { margin: 0 0 20px; padding: 0; }
 ul.kv > li, ol.kv > li { position: relative; padding: 0 0 12px 10.5em; list-style: none; }
@@ -67,6 +67,21 @@ ul.kv > li > strong:first-child, ol.kv > li > strong:first-child {
   color: #494949;
 }
 ul.kv img { display: block; width: 100%; max-width: 340px; height: auto; margin: 8px 0 0; border: 1px solid #e5e5e5; border-radius: 4px; }
+
+/* third column of small institution logos (About: employment, education) */
+ul.kv.with-logos > li { min-height: 30px; padding-right: 46px; }
+ul.kv.with-logos > li > img.kv-logo {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 30px;
+  height: 30px;
+  max-width: none;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  object-fit: contain;
+}
 
 /* ---------- publications ---------- */
 
@@ -100,6 +115,22 @@ ol.pubs a:hover { color: #fff; background: #267CB9; font-weight: normal; }
 .footer-links a { margin-right: 10px; }
 .footer-links a::before { content: "["; color: #aaa; }
 .footer-links a::after  { content: "]"; color: #aaa; }
+.footer-links a.icon::before, .footer-links a.icon::after { content: none; }   /* X, LinkedIn logos */
+.footer-links a.icon svg { width: 14px; height: 14px; vertical-align: -2px; fill: currentColor; }
+
+/* ---------- CV page: the PDF shown inline ---------- */
+
+.cv-embed {
+  display: block;
+  width: 100%;
+  height: 80vh;
+  min-height: 480px;
+  margin-top: 10px;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  background: #fff;
+}
+.cv-embed p { margin: 0; padding: 12px; }   /* fallback text where a browser can't show PDFs inline */
 
 /* ---------- small screens (theme goes static at 720px) ---------- */
 

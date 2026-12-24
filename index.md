@@ -20,7 +20,7 @@ Email, GitHub, X and LinkedIn links are on every page. Find me elsewhere:
 - **orcid** [0000-0003-1252-5181](https://orcid.org/0000-0003-1252-5181)
 - **scholar** [Google Scholar](https://scholar.google.com/citations?user=wU6Gh3QAAAAJ&hl=en)
 - **researchgate** [ResearchGate](https://www.researchgate.net/profile/Felix-Barber)
-- **cv** [download PDF](/CV_2025.pdf)
+- **ncbi** [My Bibliography](https://www.ncbi.nlm.nih.gov/myncbi/1jUni0jTubuYpV/bibliography/public/)
 {: .kv}
 
 <figure>

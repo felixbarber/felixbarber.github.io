@@ -5,15 +5,19 @@ title: About me
 
 # About me
 
-Originally from New Zealand, I now lead the [Barber Lab](https://barbermicro.com) in the Department of Microbiology at The Ohio State University, where my research focuses on understanding the growth of the Gram-positive bacterial cell wall. Previously, I was a postdoctoral research associate in the [Rojas Lab](https://rojaslab.com) at New York University (2020–2025).
+## Employment
+
+- **2025–present** Assistant Professor of Microbiology, The Ohio State University, where I lead the [Barber Lab](https://barbermicro.com). ![](/assets/img/logos/osu.svg){: .kv-logo}
+- **2020–2025** Postdoctoral Research Associate in the [Rojas Lab](https://rojaslab.com), New York University. ![](/assets/img/logos/nyu.svg){: .kv-logo}
+{: .kv .with-logos}
 
 ## Education
 
-- **2020** Ph.D. in Molecular and Cellular Biology with a secondary field in computational science and engineering, Harvard University.
+- **2020** Ph.D. in Molecular and Cellular Biology with a secondary field in computational science and engineering, Harvard University. ![](/assets/img/logos/harvard.png){: .kv-logo}
 - **2015** Physiology course graduate, Marine Biological Laboratory.
-- **2014** Master of Advanced Study in Theoretical Physics and Applied Mathematics, University of Cambridge.
-- **2013** BSc Hons (first class) in Physics and Mathematics, Victoria University of Wellington.
-{: .kv}
+- **2014** Master of Advanced Study in Theoretical Physics and Applied Mathematics, University of Cambridge. ![](/assets/img/logos/cambridge.svg){: .kv-logo}
+- **2013** BSc Hons (first class) in Physics and Mathematics, Victoria University of Wellington. ![](/assets/img/logos/vuw.png){: .kv-logo}
+{: .kv .with-logos}
 
 ## Honors and awards
 
