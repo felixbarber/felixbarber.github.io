@@ -19,11 +19,11 @@ Originally from New Zealand, I now lead the [Barber Lab](https://barbermicro.com
 
 - **2019** Harvard Quantitative Biology Student Award.
 - **2018** Harvard Graduate Merit Fellowship.
-- **2016** Derek Bok Center Certificate of Distinction in Teaching. Awarded for SB200, a graduate level systems biology course.
+- **2016** Derek Bok Center Certificate of Distinction in Teaching. Awarded for SB200, a graduate-level systems biology course.
 - **2015** Derek Bok Center Certificate of Distinction in Teaching. Awarded for LS1A, an undergraduate intro to molecular biology course.
 - **2014–2016** William Georgetti Scholarship.
 - **2013** Gates Cambridge Scholarship.
-- **2013** Victoria University Medal for top graduate in the faculty of science.
+- **2013** Victoria University Medal for top graduate in the Faculty of Science.
 {: .kv}
 
 <figure>

@@ -5,10 +5,10 @@ title: Writing
 
 # Who said scientists can't write?
 
-Here are a few general interest articles from my days back at the Harvard based, student-run blog [Science In The News](https://sitn.hms.harvard.edu/):
+Here are a couple of general-interest articles from my days back at the Harvard-based, student-run blog [Science in the News](https://sites.harvard.edu/sitn/):
 
-- [Is it Smoky in Here? The importance of the Clean Air Act in the 21st century](https://sitn.hms.harvard.edu/flash/2019/smokey-importance-clean-air-act-21st-century/)
-- [The Future of Energy Storage: A lost opportunity for the U.S.?](https://sitn.hms.harvard.edu/flash/2017/future-energy-storage-lost-opportunity-u-s/)
+- [Is it Smoky in Here? The importance of the Clean Air Act in the 21st century](https://sites.harvard.edu/sitn/2019/06/25/smokey-importance-clean-air-act-21st-century/)
+- [The Future of Energy Storage: A lost opportunity for the U.S.?](https://sites.harvard.edu/sitn/2017/12/06/future-energy-storage-lost-opportunity-u-s/)
 
 <figure>
   <img src="/assets/img/fish_tongue_fish.jpg" alt="Tongue dorsum scraping stained by 16S rRNA fluorescence in situ hybridization" width="1400" height="821" loading="lazy">
