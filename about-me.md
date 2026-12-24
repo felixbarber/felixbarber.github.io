@@ -14,7 +14,7 @@ title: About me
 ## Education
 
 - **2020** ![](/assets/img/logos/harvard.png){: .kv-logo} Ph.D. in Molecular and Cellular Biology with a secondary field in computational science and engineering, Harvard University.
-- **2015** ![](/assets/img/logos/mbl.svg){: .kv-logo} Physiology course graduate, Marine Biological Laboratory.
+- **2015** ![](/assets/img/logos/mbl.png){: .kv-logo} Physiology course graduate, Marine Biological Laboratory.
 - **2014** ![](/assets/img/logos/cambridge.svg){: .kv-logo} Master of Advanced Study in Theoretical Physics and Applied Mathematics, University of Cambridge.
 - **2013** ![](/assets/img/logos/vuw.png){: .kv-logo} BSc Hons (first class) in Physics and Mathematics, Victoria University of Wellington.
 {: .kv .with-logos}
